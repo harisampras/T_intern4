@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Register</title>
+</head>
+<body style="text-align:center">
+    <h1>Register</h1>
+    <form action="/register" method="POST">
+        <label>Name:</label>
+        <input name="name" required>
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="passw" required>
+        <br><br>
+        <label>Phone (international, ex: +5511999998888):</label>
+        <input name="number_phone" required>
+        <br><br>
+        <input type="submit" value="Register">
+    </form>
+    {% if error %}<p style="color:red">{{ error }}</p>{% endif %}
+    {% if message %}<p style="color:green">{{ message }}</p>{% endif %}
+    <p><a href="/">Home</a></p>
+</body>
+</html>
